@@ -1,3 +1,23 @@
 ## 목차
 ### 1) 기본적인 리팩토링
-[1.]()
+[1. 함수 추출하기](https://github.com/MinJeung-Kim/Refactoring/wiki/4.-%ED%95%A8%EC%88%98-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0(6%E2%80%901))
+
+[2. 함수 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/5.-%ED%95%A8%EC%88%98-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(6%E2%80%902))
+
+[3. 변수 추출하기](https://github.com/MinJeung-Kim/Refactoring/wiki/6.-%EB%B3%80%EC%88%98-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0(6%E2%80%903%E2%80%901))
+
+[4. 변수 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/7.-%EB%B3%80%EC%88%98-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(6%E2%80%904))
+
+[5. 변수 이름 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/8.-%EB%B3%80%EC%88%98-%EC%9D%B4%EB%A6%84-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%907))
+
+[6. 함수 선언 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/9.-%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%905%E2%80%901,-6%E2%80%905%E2%80%902,-6%E2%80%905%E2%80%903))
+
+[7. 매개변수 객체 만들기](https://github.com/MinJeung-Kim/Refactoring/wiki/10.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98-%EA%B0%9D%EC%B2%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0(6%E2%80%908))
+
+[8. 변수 캡슐화 히기](https://github.com/MinJeung-Kim/Refactoring/wiki/11.-%EB%B3%80%EC%88%98-%EC%BA%A1%EC%8A%90%ED%99%94%ED%95%98%EA%B8%B0)
+
+[9. 여러 함수를 클래스로 묶기](https://github.com/MinJeung-Kim/Refactoring/wiki/12.-%EC%97%AC%EB%9F%AC-%ED%95%A8%EC%88%98%EB%A5%BC-%ED%81%B4%EB%9E%98%EC%8A%A4%EB%A1%9C-%EB%AC%B6%EA%B8%B0(6%E2%80%909))
+
+[10. 여러 함수를 변환 함수로 묶기](https://github.com/MinJeung-Kim/Refactoring/wiki/13.-%EC%97%AC%EB%9F%AC-%ED%95%A8%EC%88%98%EB%A5%BC-%EB%B3%80%ED%99%98-%ED%95%A8%EC%88%98%EB%A1%9C-%EB%AC%B6%EA%B8%B0(6%E2%80%9010))
+
+[11. 단계 쪼개기](https://github.com/MinJeung-Kim/Refactoring/wiki/14.-%EB%8B%A8%EA%B3%84-%EC%AA%BC%EA%B0%9C%EA%B8%B0(6%E2%80%9011)) 
