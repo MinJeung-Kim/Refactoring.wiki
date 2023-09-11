@@ -1,5 +1,8 @@
 ## 목차
-### 1) 기본적인 리팩토링
+### 1) [What's Refactoring ?](https://github.com/MinJeung-Kim/Refactoring/wiki/1.-What's-Refactoring-%3F)
+### 2) [나쁜 코드란?](https://github.com/MinJeung-Kim/Refactoring/wiki/2.-%EB%82%98%EC%81%9C-%EC%BD%94%EB%93%9C%EB%9E%80%3F)
+### 3) [테스트 구축](https://github.com/MinJeung-Kim/Refactoring/wiki/3.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B5%AC%EC%B6%95)
+### 4) 기본적인 리팩토링
 [1. 함수 추출하기](https://github.com/MinJeung-Kim/Refactoring/wiki/4.-%ED%95%A8%EC%88%98-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0(6%E2%80%901))
 
 [2. 함수 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/5.-%ED%95%A8%EC%88%98-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(6%E2%80%902))
