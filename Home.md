@@ -26,4 +26,4 @@
 [11. 단계 쪼개기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%8B%A8%EA%B3%84-%EC%AA%BC%EA%B0%9C%EA%B8%B0(6%E2%80%9011)) 
 
 ### 5) 캡슐화(Encapsulation)
-[1. 레코드 캡슐화하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%A0%88%EC%BD%94%EB%93%9C-%EC%BA%A1%EC%8A%90%ED%99%94%ED%95%98%EA%B8%B0)
+[1. 레코드 캡슐화하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%A0%88%EC%BD%94%EB%93%9C-%EC%BA%A1%EC%8A%90%ED%99%94%ED%95%98%EA%B8%B0(7%E2%80%901))
