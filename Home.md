@@ -24,3 +24,5 @@
 [10. 여러 함수를 변환 함수로 묶기](https://github.com/MinJeung-Kim/Refactoring/wiki/13.-%EC%97%AC%EB%9F%AC-%ED%95%A8%EC%88%98%EB%A5%BC-%EB%B3%80%ED%99%98-%ED%95%A8%EC%88%98%EB%A1%9C-%EB%AC%B6%EA%B8%B0(6%E2%80%9010))
 
 [11. 단계 쪼개기](https://github.com/MinJeung-Kim/Refactoring/wiki/14.-%EB%8B%A8%EA%B3%84-%EC%AA%BC%EA%B0%9C%EA%B8%B0(6%E2%80%9011)) 
+
+### 5) 캡슐화(Encapsulation)
