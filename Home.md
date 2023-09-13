@@ -15,7 +15,7 @@
 
 [6. 함수 선언 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%905%E2%80%901,-6%E2%80%905%E2%80%902,-6%E2%80%905%E2%80%903))
 
-[7. 매개변수 객체 만들기](https://github.com/MinJeung-Kim/Refactoring/wiki/10.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98-%EA%B0%9D%EC%B2%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0(6%E2%80%908))
+[7. 매개변수 객체 만들기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98-%EA%B0%9D%EC%B2%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0(6%E2%80%908))
 
 [8. 변수 캡슐화 히기](https://github.com/MinJeung-Kim/Refactoring/wiki/11.-%EB%B3%80%EC%88%98-%EC%BA%A1%EC%8A%90%ED%99%94%ED%95%98%EA%B8%B0)
 
