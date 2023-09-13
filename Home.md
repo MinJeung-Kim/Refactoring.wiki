@@ -11,7 +11,7 @@
 
 [4. 변수 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/7.-%EB%B3%80%EC%88%98-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(6%E2%80%904))
 
-[5. 변수 이름 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/8.-%EB%B3%80%EC%88%98-%EC%9D%B4%EB%A6%84-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%907))
+[5. 변수 이름 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%B3%80%EC%88%98-%EC%9D%B4%EB%A6%84-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%907))
 
 [6. 함수 선언 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%905%E2%80%901,-6%E2%80%905%E2%80%902,-6%E2%80%905%E2%80%903))
 
