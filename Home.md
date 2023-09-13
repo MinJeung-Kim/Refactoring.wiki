@@ -13,7 +13,7 @@
 
 [5. 변수 이름 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/8.-%EB%B3%80%EC%88%98-%EC%9D%B4%EB%A6%84-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%907))
 
-[6. 함수 선언 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/9.-%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%905%E2%80%901,-6%E2%80%905%E2%80%902,-6%E2%80%905%E2%80%903))
+[6. 함수 선언 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8-%EB%B0%94%EA%BE%B8%EA%B8%B0(6%E2%80%905%E2%80%901,-6%E2%80%905%E2%80%902,-6%E2%80%905%E2%80%903))
 
 [7. 매개변수 객체 만들기](https://github.com/MinJeung-Kim/Refactoring/wiki/10.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98-%EA%B0%9D%EC%B2%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0(6%E2%80%908))
 
