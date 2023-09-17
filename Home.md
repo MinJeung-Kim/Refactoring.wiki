@@ -36,4 +36,4 @@
 
 [5. 클래스 추출하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0(7%E2%80%905))
 
-[6. 클래스 인라인하기]()
+[6. 클래스 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(7%E2%80%906))
