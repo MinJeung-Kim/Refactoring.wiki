@@ -41,3 +41,5 @@
 [7. 위임 숨기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%9C%84%EC%9E%84-%EC%88%A8%EA%B8%B0%EA%B8%B0(7%E2%80%907))
 
 [8. 중개자 제거하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%A4%91%EA%B0%9C%EC%9E%90-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0(7%E2%80%908))
+
+[9. 알고리즘 교체하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B5%90%EC%B2%B4%ED%95%98%EA%B8%B0(7%E2%80%909))
