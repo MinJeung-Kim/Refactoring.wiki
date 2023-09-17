@@ -40,4 +40,4 @@
 
 [7. 위임 숨기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%9C%84%EC%9E%84-%EC%88%A8%EA%B8%B0%EA%B8%B0(7%E2%80%907))
 
-[8. 중개자 제거하기]()
+[8. 중개자 제거하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%A4%91%EA%B0%9C%EC%9E%90-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0(7%E2%80%908))
