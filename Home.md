@@ -45,3 +45,4 @@
 [9. 알고리즘 교체하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B5%90%EC%B2%B4%ED%95%98%EA%B8%B0(7%E2%80%909))
 
 ### 6) 기능이동
+[1. 함수 옮기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%95%A8%EC%88%98-%EC%98%AE%EA%B8%B0%EA%B8%B0(8%E2%80%901))
