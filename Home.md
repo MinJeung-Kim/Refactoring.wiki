@@ -39,3 +39,5 @@
 [6. 클래스 인라인하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%9D%B8%EB%9D%BC%EC%9D%B8%ED%95%98%EA%B8%B0(7%E2%80%906))
 
 [7. 위임 숨기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%9C%84%EC%9E%84-%EC%88%A8%EA%B8%B0%EA%B8%B0(7%E2%80%907))
+
+[8. 중개자 제거하기]()
