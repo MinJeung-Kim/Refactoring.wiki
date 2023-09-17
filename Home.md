@@ -30,4 +30,4 @@
 
 [2. 컬렉션 캡슐화하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%BB%AC%EB%A0%89%EC%85%98-%EC%BA%A1%EC%8A%90%ED%99%94%ED%95%98%EA%B8%B0(7%E2%80%902))
 
-[3. 기본형을 객체로 바꾸기]()
+[3. 기본형을 객체로 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EA%B8%B0%EB%B3%B8%ED%98%95%EC%9D%84-%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0(7%E2%80%903))
