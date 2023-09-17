@@ -35,3 +35,5 @@
 [4. 임시 변수를 질의 함수로 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%9E%84%EC%8B%9C-%EB%B3%80%EC%88%98%EB%A5%BC-%EC%A7%88%EC%9D%98-%ED%95%A8%EC%88%98%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0(7%E2%80%904))
 
 [5. 클래스 추출하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0(7%E2%80%905))
+
+[6. 클래스 인라인하기]()
