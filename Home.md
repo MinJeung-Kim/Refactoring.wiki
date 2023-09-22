@@ -53,4 +53,4 @@
 
 [4. 문장을 호출한 곳으로 옮기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%AC%B8%EC%9E%A5%EC%9D%84-%ED%98%B8%EC%B6%9C%ED%95%9C-%EA%B3%B3%EC%9C%BC%EB%A1%9C-%EC%98%AE%EA%B8%B0%EA%B8%B0(8%E2%80%904))
 
-[5. 인라인 코드를 함수 호출로 바꾸기]( )
+[5. 인라인 코드를 함수 호출로 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EC%9D%B8%EB%9D%BC%EC%9D%B8-%EC%BD%94%EB%93%9C%EB%A5%BC-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0(8%E2%80%905))
