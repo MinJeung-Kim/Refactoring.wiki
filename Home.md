@@ -49,4 +49,6 @@
 
 [2. 필드 옮기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%ED%95%84%EB%93%9C-%EC%98%AE%EA%B8%B0%EA%B8%B0(8%E2%80%902))
 
-[3. 문장을 함수로 옮기기]()
+[3. 문장을 함수로 옮기기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%AC%B8%EC%9E%A5%EC%9D%84-%ED%95%A8%EC%88%98%EB%A1%9C-%EC%98%AE%EA%B8%B0%EA%B8%B0(8%E2%80%903))
+
+[4. 문장을 호출한 곳으로 옮기기]( )
