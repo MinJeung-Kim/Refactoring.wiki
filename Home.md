@@ -57,4 +57,4 @@
 
 [6. 문장 슬라이드하기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%AC%B8%EC%9E%A5-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C%ED%95%98%EA%B8%B0(8%E2%80%906))
 
-[7. 반복문 쪼개기]()
+[7. 반복문 쪼개기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%B0%98%EB%B3%B5%EB%AC%B8-%EC%AA%BC%EA%B0%9C%EA%B8%B0(8%E2%80%907))
