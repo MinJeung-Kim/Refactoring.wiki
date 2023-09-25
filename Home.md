@@ -60,3 +60,5 @@
 [7. 반복문 쪼개기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%B0%98%EB%B3%B5%EB%AC%B8-%EC%AA%BC%EA%B0%9C%EA%B8%B0(8%E2%80%907))
 
 [8. 반복문을 파이프라인으로 바꾸기](https://github.com/MinJeung-Kim/Refactoring/wiki/%EB%B0%98%EB%B3%B5%EB%AC%B8%EC%9D%84-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%EC%9C%BC%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0(8%E2%80%908))
+
+[9. 죽은 코드 제거하기]()
